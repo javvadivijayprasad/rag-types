@@ -1,0 +1,20 @@
+Q: How many days do I have to return an e-book?
+   scores: Returns 2, Shipping 2, Login 0, Gift cards 0, Test site 0
+   picked: Returns | answer is in: Returns | RIGHT
+Q: How long is my account locked after failed login attempts?
+   scores: Returns 0, Shipping 0, Login 7, Gift cards 0, Test site 1
+   picked: Login | answer is in: Login | RIGHT
+Q: When is the staging site reset?
+   scores: Returns 0, Shipping 0, Login 2, Gift cards 0, Test site 5
+   picked: Test site | answer is in: Test site | RIGHT
+Q: How much does express shipping cost?
+   scores: Returns 0, Shipping 2, Login 0, Gift cards 0, Test site 0
+   picked: Shipping | answer is in: Shipping | RIGHT
+Q: How long is a voucher valid?
+   scores: Returns 0, Shipping 0, Login 1, Gift cards 1, Test site 1
+   picked: Login | answer is in: Gift cards | WRONG
+Q: Can I swap a present card for money?
+   scores: Returns 1, Shipping 0, Login 1, Gift cards 1, Test site 0
+   picked: Returns | answer is in: Gift cards | WRONG
+
+Right chunk for 4 of 6 questions

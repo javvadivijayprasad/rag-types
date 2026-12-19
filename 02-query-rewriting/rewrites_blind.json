@@ -1,0 +1,26 @@
+{
+ "ChatGPT": [
+  ["How many days can I get a refund for an e-book?", "What is the return period for a digital book?"],
+  ["How long will my account stay blocked after too many incorrect password attempts?", "When can I log in again after multiple failed sign-in attempts?"],
+  ["When does the test website get refreshed?", "What time is the staging environment cleared and restarted?"],
+  ["What is the price for priority delivery?", "How much do I need to pay for faster shipping?"],
+  ["How long can I use a discount coupon?", "What is the expiration period of a promotional voucher?"],
+  ["Can I exchange a gift card for cash?", "Is it possible to redeem a present card for money?"]
+ ],
+ "Claude": [
+  ["What is the refund period for a digital book?", "Within how many days can I send back an ebook purchase?"],
+  ["How long does a lockout last after too many wrong password entries?", "When is my profile unblocked after repeated unsuccessful sign-in tries?"],
+  ["When is the test environment wiped?", "What is the refresh schedule for the sandbox site?"],
+  ["What is the price of expedited delivery?", "What is the fee for fast or priority shipping?"],
+  ["When does a coupon expire?", "What is the expiration period of a discount code?"],
+  ["Can I exchange a gift card for cash?", "Is a gift certificate redeemable for a cash refund?"]
+ ],
+ "Gemini": [
+  ["Return window for digital books", "Refund deadline for downloaded reads"],
+  ["Login lockout duration after wrong passwords", "Sign-in cooldown period after failed attempts"],
+  ["Test site wipe schedule", "Preview environment refresh time"],
+  ["Fast delivery fee", "Next-day shipping price"],
+  ["Coupon expiration date", "Promo code validity period"],
+  ["Cash out gift certificate", "Redeem store card for cash"]
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ChatGPT": [
+  ["How many days do I have to return an e-book?", "What is the return period for e-books?"],
+  ["How long is my account locked after failed login attempts?", "What is the account lockout duration after multiple unsuccessful login attempts?"],
+  ["When is the staging site reset?", "How often is the test site reset?"],
+  ["How much does express shipping cost?", "What is the fee for express delivery?"],
+  ["How long is a voucher valid?", "What is the validity period of a gift card?"],
+  ["Can I swap a present card for money?", "Can I exchange a gift card for cash?"]
+ ],
+ "Claude": [
+  ["What is the returns period for an e-book?", "Within how many days are returns of e-books accepted?"],
+  ["How long does a login lockout last after failed login attempts?", "After too many failed logins, how long is login to my account blocked?"],
+  ["When is the test site reset?", "At what time is the test site data reset?"],
+  ["What is the cost of express shipping?", "What is the shipping fee for express delivery?"],
+  ["How long is a gift card valid?", "When does a gift card voucher expire?"],
+  ["Can I exchange a gift card for cash?", "Can a gift card be redeemed for money?"]
+ ],
+ "Gemini": [
+  ["Returns window for e-book orders in days", "E-book returns deadline and day limit"],
+  ["Login lockout duration after failed attempts", "Account locked duration after failed login attempts"],
+  ["Test site reset schedule and time", "When is the test site reset"],
+  ["Express shipping cost and fees", "Shipping cost for express delivery"],
+  ["Gift cards expiration and validity period", "How long are gift cards valid"],
+  ["Redeem gift cards for cash refund", "Can gift cards be exchanged for cash"]
+ ]
+}

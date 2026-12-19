@@ -7,7 +7,7 @@ Every demo uses the same five shop documents, so you can compare the types on th
 | # | Type | Folder | Status |
 |---|---|---|---|
 | 1 | Naive (basic) RAG | [`01-naive-rag`](01-naive-rag) | Ready |
-| 2 | Query rewriting | `02-query-rewriting` | Coming |
+| 2 | Query rewriting | [`02-query-rewriting`](02-query-rewriting) | Ready |
 | 3 | Hybrid search | `03-hybrid-search` | Coming |
 | 4 | Re-ranking | `04-re-ranking` | Coming |
 | 5 | Corrective RAG | `05-corrective-rag` | Coming |
@@ -18,7 +18,7 @@ Every demo uses the same five shop documents, so you can compare the types on th
 
 ## Run a demo
 
-You need Python 3.8 or newer. The episode 1 demo needs nothing else: no packages and no API key.
+You need Python 3.8 or newer. The demos so far need nothing else: no packages and no API key.
 
 ```
 git clone https://github.com/javvadivijayprasad/rag-types.git

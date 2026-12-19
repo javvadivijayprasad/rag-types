@@ -1,0 +1,56 @@
+== No rewriting (naive RAG)
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 2, Shipping 2, Login 0, Gift cards 0, Test site 0
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 0, Login 7, Gift cards 0, Test site 1
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 0, Login 2, Gift cards 0, Test site 5
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 0, Shipping 2, Login 0, Gift cards 0, Test site 0
+   WRONG | How long is a voucher valid? -> Login | Returns 0, Shipping 0, Login 1, Gift cards 1, Test site 1
+   WRONG | Can I swap a present card for money? -> Returns | Returns 1, Shipping 0, Login 1, Gift cards 1, Test site 0
+   right chunk for 4 of 6
+== Rewritten by ChatGPT, told nothing about the documents
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 5, Shipping 3, Login 4, Gift cards 2, Test site 2
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 1, Shipping 0, Login 13, Gift cards 0, Test site 2
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 1, Login 5, Gift cards 1, Test site 10
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 1, Shipping 4, Login 4, Gift cards 2, Test site 2
+   WRONG | How long is a voucher valid? -> Login | Returns 2, Shipping 0, Login 3, Gift cards 1, Test site 3
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 2, Shipping 1, Login 4, Gift cards 5, Test site 1
+   right chunk for 5 of 6
+== Rewritten by Claude, told nothing about the documents
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 5, Shipping 3, Login 3, Gift cards 1, Test site 2
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 0, Login 10, Gift cards 0, Test site 3
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 0, Login 7, Gift cards 1, Test site 11
+   WRONG | How much does express shipping cost? -> Login | Returns 2, Shipping 3, Login 5, Gift cards 1, Test site 4
+   WRONG | How long is a voucher valid? -> Login | Returns 1, Shipping 0, Login 3, Gift cards 1, Test site 3
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 2, Shipping 0, Login 4, Gift cards 7, Test site 1
+   right chunk for 4 of 6
+== Rewritten by Gemini, told nothing about the documents
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 3, Shipping 2, Login 2, Gift cards 2, Test site 0
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 0, Login 12, Gift cards 0, Test site 2
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 0, Login 2, Gift cards 0, Test site 7
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 1, Shipping 4, Login 0, Gift cards 0, Test site 0
+   WRONG | How long is a voucher valid? -> Login | Returns 0, Shipping 0, Login 1, Gift cards 1, Test site 1
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 1, Shipping 0, Login 2, Gift cards 5, Test site 0
+   right chunk for 5 of 6
+== Rewritten by ChatGPT, given the document titles
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 6, Shipping 4, Login 3, Gift cards 1, Test site 2
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 0, Login 20, Gift cards 0, Test site 4
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 0, Login 6, Gift cards 0, Test site 15
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 1, Shipping 5, Login 3, Gift cards 1, Test site 2
+   WRONG | How long is a voucher valid? -> Login | Returns 1, Shipping 0, Login 4, Gift cards 3, Test site 4
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 3, Shipping 0, Login 3, Gift cards 5, Test site 0
+   right chunk for 5 of 6
+== Rewritten by Claude, given the document titles
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 10, Shipping 3, Login 3, Gift cards 2, Test site 2
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 1, Login 16, Gift cards 0, Test site 2
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 0, Login 6, Gift cards 0, Test site 16
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 2, Shipping 6, Login 5, Gift cards 1, Test site 4
+   RIGHT | How long is a voucher valid? -> Gift cards | Returns 0, Shipping 0, Login 2, Gift cards 4, Test site 2
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 4, Shipping 0, Login 3, Gift cards 7, Test site 0
+   right chunk for 6 of 6
+== Rewritten by Gemini, given the document titles
+   RIGHT | How many days do I have to return an e-book? -> Returns | Returns 7, Shipping 5, Login 1, Gift cards 2, Test site 1
+   RIGHT | How long is my account locked after failed login attempts? -> Login | Returns 0, Shipping 0, Login 17, Gift cards 0, Test site 1
+   RIGHT | When is the staging site reset? -> Test site | Returns 0, Shipping 1, Login 4, Gift cards 1, Test site 13
+   RIGHT | How much does express shipping cost? -> Shipping | Returns 1, Shipping 7, Login 1, Gift cards 2, Test site 0
+   RIGHT | How long is a voucher valid? -> Gift cards | Returns 0, Shipping 1, Login 1, Gift cards 8, Test site 1
+   RIGHT | Can I swap a present card for money? -> Gift cards | Returns 3, Shipping 0, Login 3, Gift cards 11, Test site 0
+   right chunk for 6 of 6

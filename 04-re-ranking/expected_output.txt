@@ -1,0 +1,49 @@
+Q: How many days do I have to return an e-book? | answer is in: Returns
+   search       Returns, Shipping, Error codes     RIGHT
+   ChatGPT      Returns, Shipping, Error codes     RIGHT
+   Claude       Returns, Shipping, Error codes     RIGHT
+   Gemini       Returns, Shipping, Error codes     RIGHT
+Q: How long is my account locked after failed login attempts? | answer is in: Login
+   search       Login, Test site, Returns          RIGHT
+   ChatGPT      Login, Test site, Returns          RIGHT
+   Claude       Login, Returns, Test site          RIGHT
+   Gemini       Login, Returns, Test site          RIGHT
+Q: When is the staging site reset? | answer is in: Test site
+   search       Test site, Login, Error codes      RIGHT
+   ChatGPT      Test site, Login, Error codes      RIGHT
+   Claude       Test site, Login, Error codes      RIGHT
+   Gemini       Test site, Login, Error codes      RIGHT
+Q: How much does express shipping cost? | answer is in: Shipping
+   search       Shipping, Returns, Login           RIGHT
+   ChatGPT      Shipping, Returns, Login           RIGHT
+   Claude       Shipping, Returns, Login           RIGHT
+   Gemini       Shipping, Returns, Login           RIGHT
+Q: How long is a voucher valid? | answer is in: Gift cards
+   search       Login, Gift cards, Test site       WRONG on top
+   ChatGPT      Gift cards, Login, Test site       RIGHT
+   Claude       Gift cards, Login, Test site       RIGHT
+   Gemini       Gift cards, Login, Test site       RIGHT
+Q: Can I swap a present card for money? | answer is in: Gift cards
+   search       Returns, Login, Gift cards         WRONG on top
+   ChatGPT      Gift cards, Returns, Login         RIGHT
+   Claude       Gift cards, Returns, Login         RIGHT
+   Gemini       Gift cards, Returns, Login         RIGHT
+Q: What does error E-4071 mean? | answer is in: Error codes
+   search       Error codes, Returns, Shipping     RIGHT
+   ChatGPT      Error codes, Returns, Shipping     RIGHT
+   Claude       Error codes, Returns, Shipping     RIGHT
+   Gemini       Error codes, Returns, Shipping     RIGHT
+Q: Why was my payment refused? | answer is in: Error codes
+   search       Error codes, Returns, Shipping     RIGHT
+   ChatGPT      Error codes, Returns, Shipping     RIGHT
+   Claude       Error codes, Shipping, Returns     RIGHT
+   Gemini       Error codes, Returns, Shipping     RIGHT
+
+search only  right chunk on top for 6 of 8 questions
+ChatGPT      right chunk on top for 8 of 8 questions
+Claude       right chunk on top for 8 of 8 questions
+Gemini       right chunk on top for 8 of 8 questions
+
+keep 3: the right chunk is among the candidates for 8 of 8 questions
+keep 2: the right chunk is among the candidates for 7 of 8 questions
+keep 1: the right chunk is among the candidates for 6 of 8 questions

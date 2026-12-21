@@ -1,0 +1,6 @@
+Returns: Printed books can be returned within 30 days of delivery. E-books can be returned within 7 days, if less than 10 percent has been read.
+Shipping: Standard shipping takes 3 to 5 working days. Express shipping takes 1 working day and costs 6 pounds.
+Login: After 5 failed login attempts, the account is locked for 15 minutes.
+Gift cards: Gift cards are valid for 24 months and cannot be exchanged for cash.
+Test site: The staging site is reset every Sunday at 2 in the morning.
+Error codes: Error E-4012 means the card was declined. Error E-4071 means the session has expired.

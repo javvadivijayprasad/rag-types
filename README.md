@@ -2,13 +2,13 @@
 
 Code for the YouTube series **RAG Types in Plain Words** by Vijay (TestForge AI). Each episode explains one type of RAG: its architecture, how to build it, what it is for, and its advantages and disadvantages. Each folder here holds the small demo that episode runs.
 
-Every demo uses the same five shop documents, so you can compare the types on the same questions.
+Every demo uses the same small set of shop documents, so you can compare the types on the same questions. Episode 3 adds one document, "Error codes".
 
 | # | Type | Folder | Status |
 |---|---|---|---|
 | 1 | Naive (basic) RAG | [`01-naive-rag`](01-naive-rag) | Ready |
 | 2 | Query rewriting | [`02-query-rewriting`](02-query-rewriting) | Ready |
-| 3 | Hybrid search | `03-hybrid-search` | Coming |
+| 3 | Hybrid search | [`03-hybrid-search`](03-hybrid-search) | Ready |
 | 4 | Re-ranking | `04-re-ranking` | Coming |
 | 5 | Corrective RAG | `05-corrective-rag` | Coming |
 | 6 | Self-RAG | `06-self-rag` | Coming |

@@ -1,0 +1,36 @@
+Q: How many days do I have to return an e-book? | answer is in: Returns
+   words    picked Returns     RIGHT top 3: Returns, Shipping, Error codes
+   meaning  picked Returns     RIGHT top 3: Returns, Login, Shipping
+   hybrid   picked Returns     RIGHT top 3: Returns, Shipping, Login
+Q: How long is my account locked after failed login attempts? | answer is in: Login
+   words    picked Login       RIGHT top 3: Login, Test site, Returns
+   meaning  picked Login       RIGHT top 3: Login, Error codes, Shipping
+   hybrid   picked Login       RIGHT top 3: Login, Error codes, Shipping
+Q: When is the staging site reset? | answer is in: Test site
+   words    picked Test site   RIGHT top 3: Test site, Login, Error codes
+   meaning  picked Test site   RIGHT top 3: Test site, Login, Error codes
+   hybrid   picked Test site   RIGHT top 3: Test site, Login, Error codes
+Q: How much does express shipping cost? | answer is in: Shipping
+   words    picked Shipping    RIGHT top 3: Shipping, Returns, Login
+   meaning  picked Shipping    RIGHT top 3: Shipping, Error codes, Returns
+   hybrid   picked Shipping    RIGHT top 3: Shipping, Error codes, Returns
+Q: How long is a voucher valid? | answer is in: Gift cards
+   words    picked Login       WRONG top 3: Login, Gift cards, Test site
+   meaning  picked Error codes WRONG top 3: Error codes, Gift cards, Login
+   hybrid   picked Gift cards  RIGHT top 3: Gift cards, Login, Error codes
+Q: Can I swap a present card for money? | answer is in: Gift cards
+   words    picked Returns     WRONG top 3: Returns, Login, Gift cards
+   meaning  picked Gift cards  RIGHT top 3: Gift cards, Error codes, Shipping
+   hybrid   picked Gift cards  RIGHT top 3: Gift cards, Error codes, Login
+Q: What does error E-4071 mean? | answer is in: Error codes
+   words    picked Error codes RIGHT top 3: Error codes, Returns, Shipping
+   meaning  picked Error codes RIGHT top 3: Error codes, Test site, Shipping
+   hybrid   picked Error codes RIGHT top 3: Error codes, Test site, Shipping
+Q: Why was my payment refused? | answer is in: Error codes
+   words    picked Error codes RIGHT top 3: Error codes, Returns, Shipping
+   meaning  picked Error codes RIGHT top 3: Error codes, Login, Shipping
+   hybrid   picked Error codes RIGHT top 3: Error codes, Login, Shipping
+
+words    right chunk for 6 of 8 questions
+meaning  right chunk for 7 of 8 questions
+hybrid   right chunk for 8 of 8 questions

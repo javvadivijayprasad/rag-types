@@ -1,0 +1,6 @@
+{
+  "note": "The real replies to check_prompt_round2.txt, one run each on 20 Dec 2026, each in a new temporary or incognito chat. Only the three questions that got NO in round 1 were checked again. All three apps were sent the same prompt, because their new queries all led the search to the same documents.",
+  "ChatGPT": {"5": "YES", "6": "YES", "9": "NO"},
+  "Claude":  {"5": "YES", "6": "YES", "9": "NO"},
+  "Gemini":  {"5": "YES", "6": "YES", "9": "NO"}
+}

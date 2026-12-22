@@ -1,0 +1,9 @@
+How many days do I have to return an e-book? | Returns
+How long is my account locked after failed login attempts? | Login
+When is the staging site reset? | Test site
+How much does express shipping cost? | Shipping
+How long is a voucher valid? | Gift cards
+Can I swap a present card for money? | Gift cards
+What does error E-4071 mean? | Error codes
+Why was my payment refused? | Error codes
+Do you ship to Canada? | (not in the documents)

@@ -1,0 +1,6 @@
+{
+  "note": "The real replies to check_prompt_round1.txt, one run each on 20 Dec 2026, in temporary or incognito chats. One entry per question: YES, or NO and the new search query the app wrote.",
+  "ChatGPT": ["YES", "YES", "YES", "YES", "NO | Gift card voucher validity period", "NO | Gift card cash exchange policy", "YES", "YES", "NO | International shipping destinations Canada"],
+  "Claude":  ["YES", "YES", "YES", "YES", "NO | gift card validity period", "NO | exchange gift card for cash", "YES", "YES", "NO | international shipping countries Canada"],
+  "Gemini":  ["YES", "YES", "YES", "YES", "NO | gift cards voucher validity period", "NO | gift cards cash exchange policy", "YES", "YES", "NO | shipping international countries Canada"]
+}

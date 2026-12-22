@@ -1,0 +1,50 @@
+Q: How many days do I have to return an e-book? | right result: Returns
+   search only  Returns                  RIGHT
+   ChatGPT      Returns                  RIGHT kept
+   Claude       Returns                  RIGHT kept
+   Gemini       Returns                  RIGHT kept
+Q: How long is my account locked after failed login attempts? | right result: Login
+   search only  Login                    RIGHT
+   ChatGPT      Login                    RIGHT kept
+   Claude       Login                    RIGHT kept
+   Gemini       Login                    RIGHT kept
+Q: When is the staging site reset? | right result: Test site
+   search only  Test site                RIGHT
+   ChatGPT      Test site                RIGHT kept
+   Claude       Test site                RIGHT kept
+   Gemini       Test site                RIGHT kept
+Q: How much does express shipping cost? | right result: Shipping
+   search only  Shipping                 RIGHT
+   ChatGPT      Shipping                 RIGHT kept
+   Claude       Shipping                 RIGHT kept
+   Gemini       Shipping                 RIGHT kept
+Q: How long is a voucher valid? | right result: Gift cards
+   search only  Login                    WRONG
+   ChatGPT      Gift cards               RIGHT searched again with "Gift card voucher validity period"
+   Claude       Gift cards               RIGHT searched again with "gift card validity period"
+   Gemini       Gift cards               RIGHT searched again with "gift cards voucher validity period"
+Q: Can I swap a present card for money? | right result: Gift cards
+   search only  Returns                  WRONG
+   ChatGPT      Gift cards               RIGHT searched again with "Gift card cash exchange policy"
+   Claude       Gift cards               RIGHT searched again with "exchange gift card for cash"
+   Gemini       Gift cards               RIGHT searched again with "gift cards cash exchange policy"
+Q: What does error E-4071 mean? | right result: Error codes
+   search only  Error codes              RIGHT
+   ChatGPT      Error codes              RIGHT kept
+   Claude       Error codes              RIGHT kept
+   Gemini       Error codes              RIGHT kept
+Q: Why was my payment refused? | right result: Error codes
+   search only  Error codes              RIGHT
+   ChatGPT      Error codes              RIGHT kept
+   Claude       Error codes              RIGHT kept
+   Gemini       Error codes              RIGHT kept
+Q: Do you ship to Canada? | right result: (not in the documents)
+   search only  Shipping                 WRONG
+   ChatGPT      (not in the documents)   RIGHT searched again with "International shipping destinations Canada", still NO: say so
+   Claude       (not in the documents)   RIGHT searched again with "international shipping countries Canada", still NO: say so
+   Gemini       (not in the documents)   RIGHT searched again with "shipping international countries Canada", still NO: say so
+
+search only  right result for 6 of 9 questions
+ChatGPT      right result for 9 of 9 questions
+Claude       right result for 9 of 9 questions
+Gemini       right result for 9 of 9 questions

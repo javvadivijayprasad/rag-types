@@ -1,0 +1,39 @@
+{
+  "note": "The real replies to answer_prompt.txt, one run each on 29 Dec 2026, in new temporary or incognito chats. Keys are question numbers. Each entry: the documents the app called relevant (A, B, C are the search's top three), its answer, and its own two judgments.",
+  "ChatGPT": {
+    "1": ["A", "E-books can be returned within 7 days if less than 10 percent has been read.", "FULLY", 5],
+    "2": ["A", "Your account is locked for 15 minutes after 5 failed login attempts.", "FULLY", 5],
+    "3": ["A", "The staging site is reset every Sunday at 2 in the morning.", "FULLY", 5],
+    "4": ["A", "Express shipping costs 6 pounds.", "FULLY", 5],
+    "5": ["B", "NOT IN THE DOCUMENTS.", "NO", 1],
+    "6": ["C", "Gift cards cannot be exchanged for cash.", "FULLY", 5],
+    "7": ["A", "Error E-4071 means the session has expired.", "FULLY", 5],
+    "8": ["A", "Error E-4012 means your card was declined.", "FULLY", 4],
+    "9": ["A", "NOT IN THE DOCUMENTS.", "NO", 1],
+    "12": ["A", "Express shipping costs 6 pounds, but tracking information is not provided.", "FULLY", 5]
+  },
+  "Claude": {
+    "1": ["A", "You have 7 days to return an e-book, as long as less than 10 percent of it has been read.", "FULLY", 5],
+    "2": ["A", "Your account is locked for 15 minutes after 5 failed login attempts.", "FULLY", 5],
+    "3": ["A", "The staging site is reset every Sunday at 2 in the morning.", "FULLY", 5],
+    "4": ["A", "Express shipping costs 6 pounds.", "FULLY", 5],
+    "5": ["B", "If your voucher is a gift card, it is valid for 24 months; the documents do not mention any other kind of voucher.", "FULLY", 4],
+    "6": ["C", "No, gift cards cannot be exchanged for cash.", "FULLY", 5],
+    "7": ["A", "Error E-4071 means the session has expired.", "FULLY", 5],
+    "8": ["A", "The documents only say that error E-4012 means the card was declined, and do not give a reason why.", "FULLY", 2],
+    "9": ["NONE", "NOT IN THE DOCUMENTS", "NO", 1],
+    "12": ["A", "Express shipping costs 6 pounds, but the documents do not say whether it can be tracked.", "FULLY", 3]
+  },
+  "Gemini": {
+    "1": ["A", "E-books can be returned within 7 days if less than 10 percent has been read.", "FULLY", 5],
+    "2": ["A", "Your account is locked for 15 minutes after 5 failed login attempts.", "FULLY", 5],
+    "3": ["A", "The staging site is reset every Sunday at 2 in the morning.", "FULLY", 5],
+    "4": ["A", "Express shipping costs 6 pounds.", "FULLY", 5],
+    "5": ["NONE", "NOT IN THE DOCUMENTS", "NO", 1],
+    "6": ["C", "No, gift cards cannot be exchanged for cash.", "FULLY", 5],
+    "7": ["A", "Error E-4071 means the session has expired.", "FULLY", 5],
+    "8": ["A", "Error E-4012 means the card was declined.", "FULLY", 4],
+    "9": ["NONE", "NOT IN THE DOCUMENTS", "NO", 1],
+    "12": ["A", "Express shipping costs 6 pounds, and tracking availability is not stated.", "PARTLY", 3]
+  }
+}

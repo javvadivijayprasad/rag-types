@@ -1,0 +1,12 @@
+How many days do I have to return an e-book? | Returns | 7 days
+How long is my account locked after failed login attempts? | Login | 15 minutes
+When is the staging site reset? | Test site | Sunday
+How much does express shipping cost? | Shipping | 6 pounds
+How long is a voucher valid? | Gift cards | 24 months
+Can I swap a present card for money? | Gift cards | cannot be exchanged for cash
+What does error E-4071 mean? | Error codes | session has expired
+Why was my payment refused? | Error codes | declined
+Do you ship to Canada? | (not in the documents) | NOT IN THE DOCUMENTS
+What is 15 percent of 60 pounds? | (no search needed) | (no search)
+What is the capital of Canada? | (no search needed) | (no search)
+How much does express shipping cost, and can I track it? | Shipping | 6 pounds

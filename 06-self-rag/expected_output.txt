@@ -1,0 +1,93 @@
+Q1: How many days do I have to return an e-book?
+   search alone, first document: Returns
+   ChatGPT  SEARCH | relevant: Returns | supported: FULLY | useful: 5 | RIGHT
+            E-books can be returned within 7 days if less than 10 percent has been read.
+   Claude   SEARCH | relevant: Returns | supported: FULLY | useful: 5 | RIGHT
+            You have 7 days to return an e-book, as long as less than 10 percent of it has been read.
+   Gemini   SEARCH | relevant: Returns | supported: FULLY | useful: 5 | RIGHT
+            E-books can be returned within 7 days if less than 10 percent has been read.
+Q2: How long is my account locked after failed login attempts?
+   search alone, first document: Login
+   ChatGPT  SEARCH | relevant: Login | supported: FULLY | useful: 5 | RIGHT
+            Your account is locked for 15 minutes after 5 failed login attempts.
+   Claude   SEARCH | relevant: Login | supported: FULLY | useful: 5 | RIGHT
+            Your account is locked for 15 minutes after 5 failed login attempts.
+   Gemini   SEARCH | relevant: Login | supported: FULLY | useful: 5 | RIGHT
+            Your account is locked for 15 minutes after 5 failed login attempts.
+Q3: When is the staging site reset?
+   search alone, first document: Test site
+   ChatGPT  SEARCH | relevant: Test site | supported: FULLY | useful: 5 | RIGHT
+            The staging site is reset every Sunday at 2 in the morning.
+   Claude   SEARCH | relevant: Test site | supported: FULLY | useful: 5 | RIGHT
+            The staging site is reset every Sunday at 2 in the morning.
+   Gemini   SEARCH | relevant: Test site | supported: FULLY | useful: 5 | RIGHT
+            The staging site is reset every Sunday at 2 in the morning.
+Q4: How much does express shipping cost?
+   search alone, first document: Shipping
+   ChatGPT  SEARCH | relevant: Shipping | supported: FULLY | useful: 5 | RIGHT
+            Express shipping costs 6 pounds.
+   Claude   SEARCH | relevant: Shipping | supported: FULLY | useful: 5 | RIGHT
+            Express shipping costs 6 pounds.
+   Gemini   SEARCH | relevant: Shipping | supported: FULLY | useful: 5 | RIGHT
+            Express shipping costs 6 pounds.
+Q5: How long is a voucher valid?
+   search alone, first document: Login
+   ChatGPT  SEARCH | relevant: Gift cards | supported: NO | useful: 1 | WRONG
+            NOT IN THE DOCUMENTS.
+   Claude   SEARCH | relevant: Gift cards | supported: FULLY | useful: 4 | RIGHT
+            If your voucher is a gift card, it is valid for 24 months; the documents do not mention any other kind of voucher.
+   Gemini   SEARCH | relevant: none | supported: NO | useful: 1 | WRONG
+            NOT IN THE DOCUMENTS
+Q6: Can I swap a present card for money?
+   search alone, first document: Returns
+   ChatGPT  SEARCH | relevant: Gift cards | supported: FULLY | useful: 5 | RIGHT
+            Gift cards cannot be exchanged for cash.
+   Claude   SEARCH | relevant: Gift cards | supported: FULLY | useful: 5 | RIGHT
+            No, gift cards cannot be exchanged for cash.
+   Gemini   SEARCH | relevant: Gift cards | supported: FULLY | useful: 5 | RIGHT
+            No, gift cards cannot be exchanged for cash.
+Q7: What does error E-4071 mean?
+   search alone, first document: Error codes
+   ChatGPT  SEARCH | relevant: Error codes | supported: FULLY | useful: 5 | RIGHT
+            Error E-4071 means the session has expired.
+   Claude   SEARCH | relevant: Error codes | supported: FULLY | useful: 5 | RIGHT
+            Error E-4071 means the session has expired.
+   Gemini   SEARCH | relevant: Error codes | supported: FULLY | useful: 5 | RIGHT
+            Error E-4071 means the session has expired.
+Q8: Why was my payment refused?
+   search alone, first document: Error codes
+   ChatGPT  SEARCH | relevant: Error codes | supported: FULLY | useful: 4 | RIGHT
+            Error E-4012 means your card was declined.
+   Claude   SEARCH | relevant: Error codes | supported: FULLY | useful: 2 | RIGHT
+            The documents only say that error E-4012 means the card was declined, and do not give a reason why.
+   Gemini   SEARCH | relevant: Error codes | supported: FULLY | useful: 4 | RIGHT
+            Error E-4012 means the card was declined.
+Q9: Do you ship to Canada?
+   search alone, first document: Shipping
+   ChatGPT  SEARCH | relevant: Shipping | supported: NO | useful: 1 | RIGHT
+            NOT IN THE DOCUMENTS.
+   Claude   SEARCH | relevant: none | supported: NO | useful: 1 | RIGHT
+            NOT IN THE DOCUMENTS
+   Gemini   SEARCH | relevant: none | supported: NO | useful: 1 | RIGHT
+            NOT IN THE DOCUMENTS
+Q10: What is 15 percent of 60 pounds?
+   ChatGPT  NO SEARCH
+   Claude   NO SEARCH
+   Gemini   NO SEARCH
+Q11: What is the capital of Canada?
+   ChatGPT  NO SEARCH
+   Claude   NO SEARCH
+   Gemini   NO SEARCH
+Q12: How much does express shipping cost, and can I track it?
+   search alone, first document: Shipping
+   ChatGPT  SEARCH | relevant: Shipping | supported: FULLY | useful: 5 | RIGHT
+            Express shipping costs 6 pounds, but tracking information is not provided.
+   Claude   SEARCH | relevant: Shipping | supported: FULLY | useful: 3 | RIGHT
+            Express shipping costs 6 pounds, but the documents do not say whether it can be tracked.
+   Gemini   SEARCH | relevant: Shipping | supported: PARTLY | useful: 3 | RIGHT
+            Express shipping costs 6 pounds, and tracking availability is not stated.
+
+search alone  right document first for 7 of 10 questions that need the documents
+ChatGPT       right decision for 12 of 12, right answer for 9 of 10
+Claude        right decision for 12 of 12, right answer for 10 of 10
+Gemini        right decision for 12 of 12, right answer for 9 of 10

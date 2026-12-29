@@ -11,7 +11,7 @@ Every demo uses the same small set of shop documents, so you can compare the typ
 | 3 | Hybrid search | [`03-hybrid-search`](03-hybrid-search) | Ready |
 | 4 | Re-ranking | [`04-re-ranking`](04-re-ranking) | Ready |
 | 5 | Corrective RAG | [`05-corrective-rag`](05-corrective-rag) | Ready |
-| 6 | Self-RAG | `06-self-rag` | Coming |
+| 6 | Self-RAG | [`06-self-rag`](06-self-rag) | Ready |
 | 7 | Graph RAG | `07-graph-rag` | Coming |
 | 8 | Agentic RAG | `08-agentic-rag` | Coming |
 | 9 | Multimodal RAG | `09-multimodal-rag` | Coming |
